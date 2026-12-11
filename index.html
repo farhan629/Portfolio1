@@ -1,205 +1,893 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X_UA_compatible" content="IE-edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PORTFOLIO</title>
+    <meta name="description" content="Mohamed Farhan Khan A — Software Developer specializing in .NET Core & Python Microservices, Multi-Agent AI Systems, React, Angular, Next.js, and Cloud-Native AKS deployments.">
+    <meta name="theme-color" content="#07090e">
+    <title>Mohamed Farhan Khan A — Software Developer & Systems Engineer</title>
+
+    <!-- Fonts: Space Grotesk (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code/Metrics) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-<header class="header">
-    <a href="#" class="logo"><u><span>Mohamed</span>FarhanKhan</u><img src="" height="50" ></a>
-    
-    <div class="bx bx-menu" id ="menu-icon"></div>
-    <nav class="navbar">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About me</a>
-        <a href="#education">My Journy</a>
-        <a href="#skills">Portfolio</a>
+    <!-- Subtle Ambient Background Grid & Glow -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-grid"></div>
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+    </div>
 
-    </nav>
-</header>    
-<section class="home" id="home">
-    <div class="home-content">
-        <h1>Hi, I'm <br><span>MOHAMED FARHAN KHAN</span></h1>
-        <div class="text-animation">
-            <h3>Seeking For Internship</h3>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <a href="#home" class="logo" aria-label="Mohamed Farhan Khan Home">
+            <span class="logo-mark">MFK</span>
+            <span class="logo-text">Farhan<span class="accent">.dev</span></span>
+        </a>
+
+        <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+            <a href="#home" class="nav-link active">Overview</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#architecture" class="nav-link">Architecture</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#github" class="nav-link">GitHub</a>
+            <a href="#skills" class="nav-link">Stack</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light or Dark Theme" title="Switch Theme">
+                <i class='bx bx-sun' id="theme-icon"></i>
+            </button>
+            <a href="#contact" class="btn btn-sm btn-primary hide-mobile">Hire Me</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                <i class='bx bx-menu'></i>
+            </button>
         </div>
-        <p>I am a second-year student at Velammal College of Engineering and Technology, pursuing a degree in computer science and engineering. With a keen interest in IT/Software,I am eager to gain hands-on experience and apply my academic knowledge in a professional setting.
-             My coursework and projects have equipped me with a solid foundation in C,PYTHON,HTML,CSS,SQL,PHP,LINUX and I am excited to bring my enthusiasm and dedication to an internship role.
-        </p>
+    </header>
 
-    </div>
-     
-
-
-
-<div class="home-sci">
-    <a href="https://www.facebook.com/profile.php?id=100021930619863"><i class='bx bxl-facebook-circle'></i></a>
-    <a href="https://www.linkedin.com/in/mohamed-farhan-khan-164807282/"><i class='bx bxl-linkedin'></i></a>
-    <a href="https://www.instagram.com/_.farhan._pvt/"><i class='bx bxl-instagram'></i></a>
-
-</div>
-</section>
-
-<section class="about" id="about">
-    <h2 class="heading">About <span>me</span></h2>
-    <div class="about-img">
-        <img src="./IMG-20240515-WA0010-removebg-preview (1).png" alt="">
-        <span class="circle-spin"></span>
-    </div>
-    <div class="about-contact">
-        
-        <p>Hello! I am a dedicated and ambitious second-year student at Velammal College of Engineering and Technology, currently pursuing a degree in computer science and engineering. My passion for Software/IT drives me to seek opportunities where I can apply my academic knowledge, develop new skills, and contribute to innovative projects.</p>
-
-
-        <div class="btn-box btns">
-            <a href="#" class="btn">Read More</a>
-        </div>
-    </div>
-
-</section>
-
-
-
-
-
-<section class="education" id="education">
-    <h2 class="heading">My <span>Journy</span></h2>
-    <div class="education-row">
-        <div class="education-column">  
-            <h3 class="title">Schooling</h3>
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2019-2020</div>
-                        <h3>SSLC</h3>
-                        <p>I scored 65.8% in my SSLC exam, demonstrating a solid academic foundation and commitment to my educational journey.</p>
-
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-pill">
+                        <span class="pulse-dot"></span>
+                        <span>Software Developer &bull; Available for Full-Stack &amp; Backend Roles</span>
                     </div>
-                </div>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i>2020-2021</div>
-                        <h3></h3>
-                        <p>In the 2020-2021 academic year, I chose the Computer Science group for my 11th standard studies, building a strong foundation in programming, algorithms, and computational theory.</p>
 
+                    <h1 class="hero-title">
+                        Building resilient <span class="gradient-text">microservices</span> &amp; <span class="gradient-text-alt">AI agent systems</span>.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Mohamed Farhan Khan A</strong> — a Software Developer experienced across
+                        <strong>.NET Core (C#)</strong>, <strong>Python / FastAPI</strong>, <strong>Angular</strong>, <strong>React &amp; Next.js 14</strong>,
+                        and <strong>Kubernetes (AKS / Istio)</strong>. Most recently engineered distributed enterprise portals and an 18-service AI Agent Orchestrator at Propel Technology Solutions.
+                    </p>
+
+                    <div class="hero-rotator" aria-live="polite">
+                        <span class="mono-label">&gt;_ focus:</span>
+                        <span class="rotator-text" id="rotator-text">18-Service AI Agent Orchestration</span>
                     </div>
-                </div>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2021-2022</div>
-                        <h3>HSC</h3>
-                        <p>In 2022, I achieved a score of 70.8% in my Higher Secondary Certificate (HSC) examination. Focused on the Computer Science stream, this period honed my proficiency in programming and computational theory, bolstering my analytical prowess. It served as a pivotal step toward my academic and career aspirations.</p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class='bx bx-right-arrow-alt'></i>
+                        </a>
+                        <a href="#architecture" class="btn btn-outline">
+                            <i class='bx bx-network-chart'></i>
+                            <span>System Architecture</span>
+                        </a>
+                        <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <i class='bx bxl-github'></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-card">
+                            <span class="metric-value">18</span>
+                            <span class="metric-label">Microservices in Agent V3</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-value" id="metric-repos">21</span>
+                            <span class="metric-label">Public GitHub Repos</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-value">4+</span>
+                            <span class="metric-label">Live Cloud Deployments</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-value">2026</span>
+                            <span class="metric-label">B.E. CSE (7.73 CGPA)</span>
+                        </div>
                     </div>
                 </div>
 
+                <div class="hero-visual reveal">
+                    <div class="portrait-card">
+                        <div class="portrait-frame">
+                            <img src="./assets/profile.jpg" alt="Mohamed Farhan Khan A" class="portrait-img">
+                        </div>
+                        <div class="portrait-footer">
+                            <div class="portrait-meta">
+                                <span class="portrait-name">Mohamed Farhan Khan A</span>
+                                <span class="portrait-loc"><i class='bx bx-map'></i> Madurai, India</span>
+                            </div>
+                            <div class="portrait-socials">
+                                <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                                <a href="https://www.linkedin.com/in/farhanamfk" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                                <a href="mailto:farhanamfk@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Floating Code Snippet Badge -->
+                        <div class="floating-badge badge-top">
+                            <i class='bx bx-server'></i>
+                            <div>
+                                <small>Core Stack</small>
+                                <strong>.NET Core &bull; FastAPI &bull; AKS</strong>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class='bx bx-bot'></i>
+                            <div>
+                                <small>AI Systems</small>
+                                <strong>RAG &bull; pgvector &bull; MCP</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="education-column">  
-            <h3 class="title">College Education</h3>
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2022-2023</div>
-                        <h3>First Semester:</h3>
-                        <p>I am pleased to share that in my first semester at Velammal College of Engineering and Technology during the academic year 2022-2023, I achieved a CGPA of 7.89. This reflects my dedication to academic excellence and sets a solid foundation for my future studies.                        </p> 
+        </section>
+
+        <!-- ==================== EXPERIENCE SECTION ==================== -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">01 / Career Trajectory</span>
+                    <h2 class="section-title">Engineering Experience</h2>
+                    <p class="section-desc">
+                        From foundational full-stack web internships to architecting production microservices, multi-agent AI orchestration, and cloud-native AKS deployments.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Propel Technology Solutions -->
+                    <article class="timeline-item featured-exp reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <div class="exp-header">
+                                <div>
+                                    <span class="exp-badge primary">Production Engineering</span>
+                                    <h3>Software Developer</h3>
+                                    <p class="exp-company">Propel Technology Solutions</p>
+                                </div>
+                                <div class="exp-period">
+                                    <i class='bx bx-calendar'></i>
+                                    <span>Jan 2026 &ndash; Sep 2026</span>
+                                </div>
+                            </div>
+
+                            <ul class="exp-bullets">
+                                <li>Designed and built independently deployable <strong>.NET Core (C#)</strong> REST microservices using layered architecture, dependency injection, async programming, and database-per-service isolation.</li>
+                                <li>Implemented inter-service communication over <strong>gRPC &amp; REST</strong>, pairing <strong>Redis caching</strong> with <strong>PostgreSQL</strong> persistence to lower database load and accelerate high-traffic endpoints.</li>
+                                <li>Built data-driven <strong>Angular</strong> modules (reactive forms, routing, RxJS), <strong>React</strong> real-time dashboards, and <strong>Next.js 14 (App Router)</strong> web-chat client components.</li>
+                                <li>Contributed to the <strong>Agent Orchestrator Platform (V3)</strong>, an 18-service <strong>Python 3.12 / FastAPI</strong> system across shared auth (JWT/Keycloak), messaging (NATS JetStream, Azure Service Bus), and PostgreSQL + pgvector libraries.</li>
+                                <li>Shipped services to <strong>AKS</strong> via <strong>Istio ingress</strong> and Azure Container Registry through <strong>GitLab &amp; Azure DevOps CI/CD</strong> pipelines with strict security guardrails and Agile sprint delivery.</li>
+                            </ul>
+
+                            <div class="tech-tags">
+                                <span>.NET Core (C#)</span>
+                                <span>Python 3.12 / FastAPI</span>
+                                <span>gRPC &amp; REST</span>
+                                <span>Angular &amp; RxJS</span>
+                                <span>React &amp; Next.js 14</span>
+                                <span>PostgreSQL + pgvector</span>
+                                <span>Redis</span>
+                                <span>NATS JetStream</span>
+                                <span>AKS &amp; Istio</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Solar Sys -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <div class="exp-header">
+                                <div>
+                                    <span class="exp-badge">Internship</span>
+                                    <h3>Web Developer Intern</h3>
+                                    <p class="exp-company">Solar Sys Innovations</p>
+                                </div>
+                                <div class="exp-period">
+                                    <i class='bx bx-calendar'></i>
+                                    <span>Jun 2024 &ndash; Jul 2024</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Worked as a Software Developer Intern building and integrating end-to-end full-stack web applications, connecting modern frontend interfaces with backend APIs and relational databases.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>Full-Stack Web</span>
+                                <span>React</span>
+                                <span>REST APIs</span>
+                                <span>SQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Code Bind Technologies -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <div class="exp-header">
+                                <div>
+                                    <span class="exp-badge">Internship</span>
+                                    <h3>Web Developer Intern</h3>
+                                    <p class="exp-company">Code Bind Technologies</p>
+                                </div>
+                                <div class="exp-period">
+                                    <i class='bx bx-calendar'></i>
+                                    <span>Dec 2023 &ndash; Jan 2024</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Completed an intensive web development internship, establishing strong engineering fundamentals in semantic HTML5, responsive CSS layouts, and client-side JavaScript interactivity.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive UI</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ARCHITECTURE SPOTLIGHT ==================== -->
+        <section class="section alt-surface" id="architecture">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">02 / Systems Design</span>
+                    <h2 class="section-title">Architecture Spotlight</h2>
+                    <p class="section-desc">
+                        Interactive breakdown of the distributed architectures I've engineered across AI agent orchestration and enterprise microservices.
+                    </p>
+                </div>
+
+                <div class="arch-tabs reveal" role="tablist" aria-label="Architecture Blueprints">
+                    <button class="arch-tab active" data-arch="agent-v3" role="tab" aria-selected="true">
+                        <i class='bx bx-bot'></i>
+                        <span>Agent Orchestrator V3 (18-Service AI)</span>
+                    </button>
+                    <button class="arch-tab" data-arch="dotnet-mesh" role="tab" aria-selected="false">
+                        <i class='bx bx-cube-alt'></i>
+                        <span>Enterprise .NET &amp; Smart Hub Mesh</span>
+                    </button>
+                </div>
+
+                <!-- Blueprint 1: Agent Orchestrator V3 -->
+                <div class="arch-panel active reveal" id="arch-agent-v3">
+                    <div class="arch-flow">
+                        <div class="arch-node">
+                            <span class="node-step">01</span>
+                            <h4>Next.js 14 Web Client</h4>
+                            <p>App Router chat UI streaming execution state &amp; human-in-the-loop approvals.</p>
+                            <code>App Router &bull; JWT/Keycloak</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node">
+                            <span class="node-step">02</span>
+                            <h4>Classifier &amp; Master Agent</h4>
+                            <p>SetFit fast-path routing &amp; multi-step planning across specialized services.</p>
+                            <code>classifier &bull; master_agent</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node highlight-node">
+                            <span class="node-step">03</span>
+                            <h4>Orchestrator &amp; Runtime</h4>
+                            <p>Bounded model &harr; tool loop with model_router &amp; interactive tool approval.</p>
+                            <code>orchestrator &bull; runtime</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node">
+                            <span class="node-step">04</span>
+                            <h4>Tool Gateway Control Plane</h4>
+                            <p>Config-driven dispatch to ZoomInfo, Bigin, SharePoint, ADO, Zoho &amp; HTTP/MCP.</p>
+                            <code>tool_gateway &bull; MCP</code>
+                        </div>
+                    </div>
+
+                    <div class="arch-infra-bar">
+                        <div class="infra-item">
+                            <i class='bx bx-broadcast'></i>
+                            <span><strong>EventBus:</strong> Outbox Pattern + NATS JetStream &amp; Azure Service Bus</span>
+                        </div>
+                        <div class="infra-item">
+                            <i class='bx bx-data'></i>
+                            <span><strong>Persistence:</strong> Database-per-Service on PostgreSQL 16 + pgvector</span>
+                        </div>
+                        <div class="infra-item">
+                            <i class='bx bx-shield-quarter'></i>
+                            <span><strong>Deployment:</strong> AKS + Istio Ingress + Azure Container Registry</span>
+                        </div>
                     </div>
                 </div>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2022-2023</div>
-                        <h3>Second Semester </h3>
-                        <p>I am proud to maintain a strong academic record at Velammal College of Engineering and Technology. In the second semester of the 2022-2023 academic year, I achieved a commendable CGPA of 7.69, reflecting my continued dedication to academic excellence and growth.</p>
+
+                <!-- Blueprint 2: Enterprise .NET Mesh -->
+                <div class="arch-panel" id="arch-dotnet-mesh">
+                    <div class="arch-flow">
+                        <div class="arch-node">
+                            <span class="node-step">01</span>
+                            <h4>Angular / React Portals</h4>
+                            <p>Role-based Sub K, Client, Fixed Asset, and Smart Resident/Admin dashboards.</p>
+                            <code>Angular RxJS &bull; React Hooks</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node">
+                            <span class="node-step">02</span>
+                            <h4>Istio Ingress &amp; API Edge</h4>
+                            <p>TLS routing, security guardrails, and containerized AKS ingress management.</p>
+                            <code>AKS &bull; Istio &bull; Docker</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node highlight-node">
+                            <span class="node-step">03</span>
+                            <h4>.NET Core Microservices</h4>
+                            <p>Independently deployable services talking via high-speed gRPC &amp; REST APIs.</p>
+                            <code>C# &bull; gRPC &bull; DI &bull; Async</code>
+                        </div>
+                        <div class="arch-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                        <div class="arch-node">
+                            <span class="node-step">04</span>
+                            <h4>Redis + Isolated PostgreSQL</h4>
+                            <p>Low-latency Redis caching paired with schema-isolated PostgreSQL databases.</p>
+                            <code>Redis &bull; PostgreSQL</code>
+                        </div>
+                    </div>
+
+                    <div class="arch-infra-bar">
+                        <div class="infra-item">
+                            <i class='bx bx-calculator'></i>
+                            <span><strong>Domain Logic:</strong> Automated asset depreciation, disposal gain/loss &amp; tax compliance</span>
+                        </div>
+                        <div class="infra-item">
+                            <i class='bx bx-chip'></i>
+                            <span><strong>IoT Integration:</strong> Z-Wave smart device telemetry, QR visitor passes &amp; billing events</span>
+                        </div>
+                        <div class="infra-item">
+                            <i class='bx bx-git-branch'></i>
+                            <span><strong>CI/CD:</strong> Automated pipelines via GitLab &amp; Azure DevOps</span>
+                        </div>
                     </div>
                 </div>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2023-2024</div>
-                        <h3>Third Semester</h3>
-                        <p>I continue to demonstrate strong academic performance at Velammal College of Engineering and Technology. In the third semester of the 2022-2023 academic year, I achieved a notable CGPA of 7.79, reflecting my ongoing commitment to academic excellence and continuous improvement.
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS SECTION ==================== -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">03 / Selected Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-desc">
+                        Enterprise systems, AI agent platforms, and live full-stack web applications combining production architecture with clean user experience.
+                    </p>
+                </div>
+
+                <div class="filter-bar reveal" role="group" aria-label="Filter Projects">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai">AI &amp; Microservices</button>
+                    <button class="filter-btn" data-filter="dotnet">.NET &amp; Enterprise</button>
+                    <button class="filter-btn" data-filter="fullstack">Live Full-Stack Apps</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- 1. Agent Orchestrator Platform (V3) -->
+                    <article class="project-card featured-project reveal" data-category="ai">
+                        <div class="project-top">
+                            <span class="project-type">Flagship AI System</span>
+                            <div class="project-links">
+                                <a href="https://github.com/farhan629/workbench" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>Agent Orchestrator Platform (V3)</h3>
+                        <p>
+                            18-service microservices rewrite of the Workbench AI agent platform. Features SetFit fast-path classification, planning, bounded model&harr;tool runtime loop with human-in-the-loop approval, outbox EventBus, and the config-driven <code>tool_gateway</code> connector plane (ZoomInfo, Bigin, SharePoint, ADO, Zoho, MCP).
                         </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> 18 FastAPI Microservices</span>
+                            <span><i class='bx bx-check'></i> PostgreSQL 16 + pgvector</span>
+                            <span><i class='bx bx-check'></i> NATS JetStream &amp; AKS</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>Python 3.12</span>
+                            <span>FastAPI</span>
+                            <span>Next.js 14</span>
+                            <span>pgvector</span>
+                            <span>AKS / Istio</span>
+                        </div>
+                    </article>
 
+                    <!-- 2. Kascade 360 -->
+                    <article class="project-card reveal" data-category="dotnet">
+                        <div class="project-top">
+                            <span class="project-type">Enterprise FinTech</span>
+                            <div class="project-links">
+                                <span class="private-pill"><i class='bx bx-buildings'></i> Propel</span>
+                            </div>
+                        </div>
+                        <h3>Kascade 360 &mdash; Tax &amp; Fixed Asset Platform</h3>
+                        <p>
+                            Replaced manual Excel-based partnership tax compliance and fixed asset workflows with a scalable multi-portal platform. Built Angular front ends for Sub K Internal Portal, Client Portal, and Fixed Asset Manager backed by independently deployable .NET Core microservices.
+                        </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> Automated Depreciation &amp; Gain/Loss</span>
+                            <span><i class='bx bx-check'></i> Tax &amp; Asset Report Generation</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>Angular</span>
+                            <span>.NET Core (C#)</span>
+                            <span>Microservices</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </article>
+
+                    <!-- 3. Z-Wave Hubs Smart Apartment Platform -->
+                    <article class="project-card reveal" data-category="dotnet ai">
+                        <div class="project-top">
+                            <span class="project-type">IoT &amp; Microservices</span>
+                            <div class="project-links">
+                                <a href="https://github.com/farhan629/smart-apartment-community-management-system" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>Z-Wave Smart Apartment Platform</h3>
+                        <p>
+                            Microservices-based smart community platform connecting in-unit Z-Wave hubs to centralized visitor registration, QR visitor passes, amenity booking, billing, maintenance, and an analytics service &mdash; with each .NET Core service owning its own PostgreSQL schema.
+                        </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> Real-Time Hub &amp; Device Telemetry</span>
+                            <span><i class='bx bx-check'></i> Schema-per-Service Persistence</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>React / Angular</span>
+                            <span>.NET Core (C#)</span>
+                            <span>PostgreSQL</span>
+                            <span>Z-Wave IoT</span>
+                        </div>
+                    </article>
+
+                    <!-- 4. FlimNxt Live Voting -->
+                    <article class="project-card reveal" data-category="fullstack">
+                        <div class="project-top">
+                            <span class="project-type">Live Production App</span>
+                            <div class="project-links">
+                                <a href="https://flimnxt.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" title="Open Live App">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="https://github.com/farhan629/flimnxt-frontend" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>FlimNxt &mdash; Real-Time Live Voting</h3>
+                        <p>
+                            High-responsiveness voting web application built with React + Vite and Supabase Realtime. Delivers instant leaderboard updates, live vote percentage bars, deadline countdown timers, confetti celebrations, and winner spotlight transitions.
+                        </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> Supabase Realtime Sync</span>
+                            <span><i class='bx bx-check'></i> Deployed on Vercel</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </article>
+
+                    <!-- 5. Milk Delivery Tracking System -->
+                    <article class="project-card reveal" data-category="fullstack">
+                        <div class="project-top">
+                            <span class="project-type">Full-Stack SaaS</span>
+                            <div class="project-links">
+                                <a href="https://milk-delivery-one.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" title="Open Live App">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="https://github.com/farhan629/milkDelivery" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>Milk Delivery Tracking System</h3>
+                        <p>
+                            End-to-end daily milk subscription, delivery scheduling, and billing platform with dedicated User and Admin portals. Supports quantity presets (250ml&ndash;2L), morning/evening slots, calendar tracking, and automated monthly spend analytics.
+                        </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> Role-Based Admin &amp; User Views</span>
+                            <span><i class='bx bx-check'></i> Calendar &amp; Billing Engine</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
+                            <span>Vercel</span>
+                        </div>
+                    </article>
+
+                    <!-- 6. .NET Core Backend APIs & Angular Editorial -->
+                    <article class="project-card reveal" data-category="dotnet fullstack">
+                        <div class="project-top">
+                            <span class="project-type">Backend &amp; Frontend Craft</span>
+                            <div class="project-links">
+                                <a href="https://marriage-invitation-card-lime.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Live Angular Site" title="Open Live Angular App">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="https://github.com/farhan629/Employee" target="_blank" rel="noopener noreferrer" aria-label="Employee .NET Repo">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>.NET Core APIs &amp; Angular Showcase</h3>
+                        <p>
+                            Collection of clean backend and frontend builds on GitHub: containerized C# .NET Core services (<code>Employee</code> with EF Core migrations &amp; Docker, <code>Note-manager-backend</code>), MCP email tooling, and a cinematic Angular + SCSS digital invitation deployed on Vercel.
+                        </p>
+                        <div class="project-highlights">
+                            <span><i class='bx bx-check'></i> Dockerized .NET Core + DTOs</span>
+                            <span><i class='bx bx-check'></i> Angular Standalone + SCSS</span>
+                        </div>
+                        <div class="tech-tags">
+                            <span>C# / .NET Core</span>
+                            <span>Docker</span>
+                            <span>Angular</span>
+                            <span>SCSS</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== GITHUB PROFILE ANALYSIS ==================== -->
+        <section class="section alt-surface" id="github">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">04 / Open Source Footprint</span>
+                    <h2 class="section-title">GitHub Profile Intelligence</h2>
+                    <p class="section-desc">
+                        Live-analyzed snapshot of <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" class="inline-link">@farhan629</a> &mdash; highlighting primary codebases, recent engineering commits, and live deployments.
+                    </p>
+                </div>
+
+                <div class="github-grid">
+                    <!-- Left: Language & Activity Summary -->
+                    <div class="gh-card reveal">
+                        <div class="gh-profile-head">
+                            <div class="gh-user">
+                                <i class='bx bxl-github'></i>
+                                <div>
+                                    <h3>@farhan629</h3>
+                                    <span>Active since Jan 2021 &bull; <strong id="gh-repo-count">21</strong> Public Repositories</span>
+                                </div>
+                            </div>
+                            <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                View Profile <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        <div class="gh-lang-section">
+                            <h4>Primary Engineering Languages</h4>
+                            <div class="lang-bar" aria-label="Language distribution">
+                                <span style="width: 38%; background: #3572A5;" title="Python"></span>
+                                <span style="width: 26%; background: #10b981;" title="C# / .NET"></span>
+                                <span style="width: 20%; background: #3178c6;" title="TypeScript"></span>
+                                <span style="width: 11%; background: #f59e0b;" title="JavaScript"></span>
+                                <span style="width: 5%; background: #c6538c;" title="SCSS / HTML"></span>
+                            </div>
+                            <div class="lang-legend">
+                                <span><i style="background:#3572A5"></i> Python (AI / FastAPI)</span>
+                                <span><i style="background:#10b981"></i> C# (.NET Core)</span>
+                                <span><i style="background:#3178c6"></i> TypeScript (Angular / Next)</span>
+                                <span><i style="background:#f59e0b"></i> JavaScript (React / Node)</span>
+                                <span><i style="background:#c6538c"></i> SCSS / HTML</span>
+                            </div>
+                        </div>
+
+                        <div class="gh-focus-list">
+                            <div class="gh-focus-item">
+                                <i class='bx bx-bot'></i>
+                                <div>
+                                    <strong>AI Agents &amp; MCP Ecosystem</strong>
+                                    <p><code>workbench</code> (10.5 MB Python + 8.5 MB TS), <code>Mcp-using-mail</code>, and forks of <code>claude-agent-sdk-python</code> &amp; <code>karakeep</code>.</p>
+                                </div>
+                            </div>
+                            <div class="gh-focus-item">
+                                <i class='bx bx-code-curly'></i>
+                                <div>
+                                    <strong>DSA &amp; Competitive Problem Solving</strong>
+                                    <p>Maintains <code>Simply-way-of-data-structures-in-C-JAVA</code> and active LeetCode profile (<a href="https://leetcode.com/u/farhanamfk/" target="_blank" rel="noopener noreferrer" class="inline-link">@farhanamfk</a>).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Recent / Highlighted Repositories Feed (Hydrated with live GitHub API when online) -->
+                    <div class="gh-card reveal">
+                        <div class="gh-feed-head">
+                            <h4>Notable Repositories</h4>
+                            <span class="sync-pill" id="gh-sync-status">Verified Snapshot</span>
+                        </div>
+                        <div class="gh-repo-list" id="gh-repo-list">
+                            <a href="https://github.com/farhan629/workbench" target="_blank" rel="noopener noreferrer" class="gh-repo-item">
+                                <div>
+                                    <strong>workbench</strong>
+                                    <p>Agent Orchestrator Platform (V3) &mdash; 18-service Python 3.12 / FastAPI + Next.js monorepo.</p>
+                                </div>
+                                <span class="repo-lang">Python</span>
+                            </a>
+                            <a href="https://github.com/farhan629/smart-apartment-community-management-system" target="_blank" rel="noopener noreferrer" class="gh-repo-item">
+                                <div>
+                                    <strong>smart-apartment-community-management-system</strong>
+                                    <p>Full-stack Z-Wave smart community, QR visitor passes, billing &amp; maintenance platform.</p>
+                                </div>
+                                <span class="repo-lang">C#</span>
+                            </a>
+                            <a href="https://github.com/farhan629/flimnxt-frontend" target="_blank" rel="noopener noreferrer" class="gh-repo-item">
+                                <div>
+                                    <strong>flimnxt-frontend</strong>
+                                    <p>Real-time live voting web app with Supabase Realtime &amp; Vercel hosting.</p>
+                                </div>
+                                <span class="repo-lang">JavaScript</span>
+                            </a>
+                            <a href="https://github.com/farhan629/Note-manager-backend" target="_blank" rel="noopener noreferrer" class="gh-repo-item">
+                                <div>
+                                    <strong>Note-manager-backend</strong> &amp; <strong>Employee</strong>
+                                    <p>Clean C# .NET Core REST APIs with DTOs, EF Core migrations, and Dockerfiles.</p>
+                                </div>
+                                <span class="repo-lang">C#</span>
+                            </a>
+                            <a href="https://github.com/farhan629/milkDelivery" target="_blank" rel="noopener noreferrer" class="gh-repo-item">
+                                <div>
+                                    <strong>milkDelivery</strong>
+                                    <p>React + Node.js + MySQL subscription tracking &amp; monthly billing dashboard.</p>
+                                </div>
+                                <span class="repo-lang">JavaScript</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TECHNICAL STACK & EDUCATION ==================== -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">05 / Capabilities &amp; Credentials</span>
+                    <h2 class="section-title">Technical Stack &amp; Education</h2>
+                    <p class="section-desc">
+                        Full-spectrum engineering toolkit spanning backend microservices, AI orchestration, modern reactive frontends, and cloud infrastructure.
+                    </p>
+                </div>
+
+                <div class="stack-grid">
+                    <div class="stack-card reveal">
+                        <div class="stack-icon"><i class='bx bx-code-alt'></i></div>
+                        <h3>Languages</h3>
+                        <div class="pill-group">
+                            <span>C#</span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-card reveal">
+                        <div class="stack-icon"><i class='bx bx-layout'></i></div>
+                        <h3>Frontend Engineering</h3>
+                        <div class="pill-group">
+                            <span>Angular</span><span>RxJS</span><span>React</span><span>Next.js 14</span><span>HTML5 / CSS3 / SCSS</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-card reveal">
+                        <div class="stack-icon"><i class='bx bx-server'></i></div>
+                        <h3>Backend &amp; APIs</h3>
+                        <div class="pill-group">
+                            <span>.NET Core (C#)</span><span>FastAPI</span><span>Microservices</span><span>gRPC</span><span>RESTful APIs</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-card reveal">
+                        <div class='stack-icon'><i class='bx bx-brain'></i></div>
+                        <h3>AI, Data &amp; Messaging</h3>
+                        <div class="pill-group">
+                            <span>RAG</span><span>PostgreSQL 16</span><span>pgvector</span><span>Redis</span><span>NATS JetStream</span><span>Kafka</span><span>Azure Service Bus</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-card reveal">
+                        <div class="stack-icon"><i class='bx bx-cloud'></i></div>
+                        <h3>Cloud, DevOps &amp; Process</h3>
+                        <div class="pill-group">
+                            <span>Azure Kubernetes (AKS)</span><span>Istio</span><span>Docker</span><span>GitLab CI/CD</span><span>Azure DevOps</span><span>Git</span><span>Agile / Scrum</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-card reveal">
+                        <div class="stack-icon"><i class='bx bx-network-chart'></i></div>
+                        <h3>Architecture &amp; Patterns</h3>
+                        <div class="pill-group">
+                            <span>Layered Architecture</span><span>Dependency Injection</span><span>Database-per-Service</span><span>Outbox EventBus</span><span>MCP Connectors</span><span>JWT / Keycloak</span>
+                        </div>
                     </div>
                 </div>
 
-            </div>
-        </div>
-    </div>
-</section>
+                <!-- Education & Achievements Strip -->
+                <div class="edu-achieve-grid">
+                    <div class="edu-card reveal">
+                        <span class="edu-tag">Education</span>
+                        <div class="edu-row">
+                            <div>
+                                <h3>B.E. in Computer Science &amp; Engineering</h3>
+                                <p>Velammal College of Engineering and Technology, Madurai</p>
+                            </div>
+                            <div class="edu-meta">
+                                <strong>2022 &ndash; 2026</strong>
+                                <span>CGPA: 7.73</span>
+                            </div>
+                        </div>
+                        <div class="edu-divider"></div>
+                        <div class="edu-row">
+                            <div>
+                                <h3>Higher Secondary Certificate (HSC, 12th Grade)</h3>
+                                <p>Mahatma Montessori Matriculation Higher Secondary School</p>
+                            </div>
+                            <div class="edu-meta">
+                                <strong>2022</strong>
+                                <span>70.8%</span>
+                            </div>
+                        </div>
+                    </div>
 
-<section class="skills" id="skills">
-    <h2 class="heading"><span>Portfolio</span></h2>
-
-    <div class="skills-row">
-        <div class="skills-column">
-            <h3 class="title">Coding Skills</h3>
-            <div class="skill-box">
-                <div class="skills-content">
-                    <div class="progress">
-                        <h3>C <Span>90%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>JAVA <Span>50%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>PYTHON <Span>70%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>LINUX <Span>40%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="skills-column">
-            <h3 class="title">Web Development</h3>
-            <div class="skill-box">
-                <div class="skills-content">
-                    <div class="progress">
-                        <h3>HTML <Span>90%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>CSS <Span>70%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>SQL <Span>85%</Span></h3>
-                        <div class="bar"><span></span></div>
-                    </div>
-                    <div class="progress">
-                        <h3>PHP <Span>80%</Span></h3>
-                        <div class="bar"><span></span></div>
+                    <div class="achieve-card reveal">
+                        <span class="edu-tag accent-tag">Achievement &amp; Profiles</span>
+                        <div class="achieve-item">
+                            <div class="trophy-box"><i class='bx bx-trophy'></i></div>
+                            <div>
+                                <h3>1st Prize &mdash; Multimedia Contest</h3>
+                                <p>Kalasalingam University (Euphoria 2024)</p>
+                            </div>
+                        </div>
+                        <div class="edu-divider"></div>
+                        <div class="profile-links-row">
+                            <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" class="mini-profile-link">
+                                <i class='bx bxl-github'></i> GitHub / farhan629
+                            </a>
+                            <a href="https://www.linkedin.com/in/farhanamfk" target="_blank" rel="noopener noreferrer" class="mini-profile-link">
+                                <i class='bx bxl-linkedin'></i> LinkedIn / farhanamfk
+                            </a>
+                            <a href="https://leetcode.com/u/farhanamfk/" target="_blank" rel="noopener noreferrer" class="mini-profile-link">
+                                <i class='bx bx-code-block'></i> LeetCode / farhanamfk
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
+        </section>
 
+        <!-- ==================== CONTACT SECTION ==================== -->
+        <section class="section alt-surface" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">06 / Get In Touch</span>
+                    <h2 class="section-title">Let's Build Something Impactful</h2>
+                    <p class="section-desc">
+                        Open to Software Developer, Backend (.NET Core / Python), and Full-Stack opportunities. Reach out directly or compose a quick note below.
+                    </p>
+                </div>
 
-        
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-card">
+                            <i class='bx bx-envelope'></i>
+                            <div class="contact-card-body">
+                                <small>Email</small>
+                                <a href="mailto:farhanamfk@gmail.com">farhanamfk@gmail.com</a>
+                            </div>
+                            <button class="copy-btn" data-copy="farhanamfk@gmail.com" aria-label="Copy email">
+                                <i class='bx bx-copy'></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class='bx bx-phone'></i>
+                            <div class="contact-card-body">
+                                <small>Phone</small>
+                                <a href="tel:+919843743400">+91 9843743400</a>
+                            </div>
+                            <button class="copy-btn" data-copy="+91 9843743400" aria-label="Copy phone number">
+                                <i class='bx bx-copy'></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class='bx bxl-linkedin-square'></i>
+                            <div class="contact-card-body">
+                                <small>LinkedIn</small>
+                                <a href="https://www.linkedin.com/in/farhanamfk" target="_blank" rel="noopener noreferrer">linkedin.com/in/farhanamfk</a>
+                            </div>
+                            <a href="https://www.linkedin.com/in/farhanamfk" target="_blank" rel="noopener noreferrer" class="copy-btn" aria-label="Open LinkedIn">
+                                <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class='bx bxl-github'></i>
+                            <div class="contact-card-body">
+                                <small>GitHub</small>
+                                <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer">github.com/farhan629</a>
+                            </div>
+                            <a href="https://github.com/farhan629" target="_blank" rel="noopener noreferrer" class="copy-btn" aria-label="Open GitHub">
+                                <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sender-name">Your Name</label>
+                                <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="sender-email">Your Email</label>
+                                <input type="email" id="sender-email" name="email" placeholder="jane@company.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message-subject">Subject</label>
+                            <input type="text" id="message-subject" name="subject" placeholder="Software Developer Opportunity / Collaboration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message-body">Message</label>
+                            <textarea id="message-body" name="message" rows="4" placeholder="Tell me about your team, role, or project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send via Email Client</span>
+                            <i class='bx bx-send'></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="footer-year">2026</span> <strong>Mohamed Farhan Khan A</strong>. Engineered with clean HTML, CSS &amp; Vanilla JS.</p>
+            <a href="#home" class="back-top" aria-label="Back to top">
+                <i class='bx bx-up-arrow-alt'></i>
+            </a>
         </div>
-    
-    </div>
+    </footer>
 
-</section>
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<footer class="footer">
-    <div class="footer-text">
-        <p>Copyright &copy; 2023 by Codeha1 | All Rights Reserved</p>
-    </div>
-    <div class="footer-iconTop">
-        <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
-    </div>
-    
-
-</footer>
-
-
-<script src="./sricpt.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
